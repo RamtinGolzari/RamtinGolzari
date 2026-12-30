@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=26&pause=900&color=00F7FF&center=true&vCenter=true&width=620&lines=Ramtin+Golzari;Automation+Enthusiast;Automating+everything%2C+one+task+at+a+time" alt="Ramtin Golzari" />
+**Hi, i'm Rami**
 
-**Computer Engineering student · Automation enthusiast**
+**Computer Engineering student**
 
 [ramtingolzari.ir](https://ramtingolzari.ir) · [astranex.ir](https://astranex.ir)
 
@@ -35,6 +35,6 @@ Most of what I build revolves around Telegram and Bale bots, plus the services a
 
 <div align="center">
 
-*Why do it manually when a script can do it forever?*
+*Write it. Break it. Understand it. Improve it.*
 
 </div>
