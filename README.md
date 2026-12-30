@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=26&pause=900&color=00F7FF&center=true&vCenter=true&width=620&lines=Ramtin+Golzari;Bots+%26+Automation+Developer;Building+things+that+run+themselves" alt="Ramtin Golzari" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=26&pause=900&color=00F7FF&center=true&vCenter=true&width=620&lines=Ramtin+Golzari;Automation+Enthusiast;Automating+everything%2C+one+task+at+a+time" alt="Ramtin Golzari" />
 
-**Computer Engineering student · Bots & automation · Python**
+**Computer Engineering student · Automation enthusiast**
 
 [ramtingolzari.ir](https://ramtingolzari.ir) · [astranex.ir](https://astranex.ir)
 
@@ -12,11 +12,13 @@
 
 ## About
 
-I build bots and automation tools — mostly around Telegram and Bale — and run the services behind them. My focus is practical systems: things that stay up, handle real users, and take repetitive work off people's plates.
+I'm a Computer Engineering student with one big obsession: **automation**.
 
-Currently managing **[AstraNex](https://astranex.ir)** and building automation for its community.
+If something in my life can be automated, I will automate it. Bots, scripts, watchers, sync jobs — I build whatever it takes so the boring, repetitive stuff runs itself while I sit back and watch. Honestly, the goal is simple: do as little manual work as humanly possible, and let the machines handle the rest.
 
-## What I work with
+Most of what I build revolves around Telegram and Bale bots, plus the services and servers behind them. I also manage **[AstraNex](https://astranex.ir)** and its community tooling.
+
+## What I play with
 
 <p>
   <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
@@ -30,12 +32,12 @@ Currently managing **[AstraNex](https://astranex.ir)** and building automation f
   <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git" />
 </p>
 
-## Focus areas
+## What I automate
 
-- **Telegram & Bale bots** — plugin-based bots, admin panels, community automation
-- **Automation** — media handling, watchers, sync jobs, self-hosted tooling
-- **Web & servers** — sites, deployment, domains, SSL, Apache vHosts
-- **AI-assisted workflows** — agents wired into everyday tools
+- **Telegram & Bale** — bots, admin panels, community automation
+- **Everyday tasks** — media handling, watchers, sync jobs, reminders
+- **Web & servers** — sites, deployment, domains, SSL
+- **AI workflows** — agents wired into the tools I already use
 
 ## GitHub stats
 
@@ -54,6 +56,6 @@ Currently managing **[AstraNex](https://astranex.ir)** and building automation f
 
 <div align="center">
 
-*Write it. Break it. Understand it. Improve it.*
+*Why do it manually when a script can do it forever?*
 
 </div>
